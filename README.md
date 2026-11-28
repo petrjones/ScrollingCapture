@@ -26,6 +26,14 @@ The editor includes cropping, arrows, highlighting and **opaque black redaction*
 
 ## Build an overview: keep the essential parts
 
+## Find text and collect crops
+
+Press **Ctrl+F** in the preview editor to find a word or phrase in the screenshot using local Windows OCR. Use **F3** and **Shift+F3** to move between highlighted matches.
+
+Resize the suggested crop by dragging an edge or corner, or draw a new crop. Add the areas you want to keep to an overview, with optional headings and notes, and export it as PNG or PDF.
+
+For examples of how to use the controls, hover over them with **Tooltips** enabled. You can turn tooltips off in the main window, and the app remembers your choice.
+
 Select several separate rectangular areas from a long capture and assemble them vertically into one compact document. For example, keep a product photograph, its specifications and warranty terms while leaving out advertisements and unrelated sections.
 
 - Choose areas in the preview editor and arrange their order with buttons or drag and drop.
